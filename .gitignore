@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+# NOTE: data/processed/customer_scores.csv and artifacts/* are committed
+# on purpose so the deployed app serves in seconds without retraining.

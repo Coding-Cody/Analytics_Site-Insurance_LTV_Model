@@ -1,0 +1,23 @@
+{
+  "source": "freMTPL2 French motor TPL (OpenML 41214/41215)",
+  "policies": 678013,
+  "claims": 26639,
+  "mean_exposure": 0.5285958971288162,
+  "claim_frequency_per_policy_year": 0.10060411296600796,
+  "mean_claim_amount": 2278.5363819963213,
+  "severity_cap_995": 34386.98710000053,
+  "frequency": {
+    "poisson_deviance": 0.323386842243405,
+    "actual_to_predicted": 1.007444369664929
+  },
+  "severity": {
+    "gamma_deviance": 1.149156353681227,
+    "actual_to_predicted": 0.9968720048175069
+  },
+  "pure_premium": {
+    "tweedie_deviance": 153.44755978756393,
+    "actual_to_predicted": 0.9848046483082145,
+    "gini": 0.30166142710074206,
+    "mean_pure_premium_per_policy_year": 177.64991973114905
+  }
+}
